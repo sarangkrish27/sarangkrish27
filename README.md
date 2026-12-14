@@ -38,21 +38,10 @@ I'm Sarang Balakrishnan, a BS Data Science student at IIT Madras. I enjoy buildi
 | **04 / Placement Portal** | Campus recruitment workflows for students and recruiters. | [Code ↗](https://github.com/sarangkrish27/placement-portal-application-mad1) |
 | **05 / Portfolio + Journal** | My personal corner of the web, built with Vue 3 and Vite. | [Live ↗](https://hi-sarang.vercel.app/) · [Code ↗](https://github.com/sarangkrish27/sarang-portfolio) |
 
----
-
-`04 / KEEP LEARNING`
-
-## THE FOUNDATIONS.
-
-| CERTIFICATION | ISSUER | SCORE |
-| :--- | :--- | :--- |
-| [Software Conceptual Design ↗](https://beta.nptel.ac.in/verify/NOC-196K-XM7H-0V93F) | NPTEL · 2026 | **91%** |
-| [Discrete Mathematics ↗](https://nptel.ac.in/noc/E_Certificate/NOC26CS68S15820000404277926) | NPTEL · 2026 | **90%** |
-| [The Complete 2024 Web Development Bootcamp ↗](https://www.udemy.com/certificate/UC-8a46bdd8-7585-42e6-a008-143db77e6efe/) | Udemy · 2024 | — |
 
 ---
 
-`05 / NOTES FROM THE PROCESS`
+`04 / NOTES FROM THE PROCESS`
 
 ## BUILD. REFLECT. WRITE.
 
